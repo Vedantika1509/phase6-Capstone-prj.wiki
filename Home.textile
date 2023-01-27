@@ -1,4 +1,4 @@
-Welcome to the phase6-Capstone-project
+Welcome to the Capstone-project
 
 This is our home page which is giving the information about our project.
 
