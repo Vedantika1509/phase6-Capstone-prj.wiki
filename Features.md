@@ -1,15 +1,15 @@
-Registration 
+1.Registration 
 
-Login 
+2.Login 
 
-Payment gateway 
+3.Payment gateway 
 
-Searching 
+4.Searching 
 
-Filtering 
+5.Filtering 
 
-Sorting 
+6.Sorting 
 
-Dynamic data 
+7.Dynamic data 
 
-Responsive and compatible with different devices 
+8.Responsive and compatible with different devices 
