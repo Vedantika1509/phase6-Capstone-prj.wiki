@@ -1,13 +1,11 @@
 Requirements:-
 
-1.Angular - 11
+Database management: MySQL and Oracle 
 
-2.Angular Material
+Backend logic: Java programming, NodeJS 
 
-3.Bootstrap 5.1
+Frontend development: JSP, Angular, Bootstrap, HTML/CSS, and Javascript 
 
-4.HTML
+Automation and testing technologies: Selenium, Jasmine, and TestNG 
 
-5.CSS
-
-6.JAVASCRIPT
+DevOps and production technologies: Git, GitHub, Jenkins, Docker, Kubernetes, and AWS 
