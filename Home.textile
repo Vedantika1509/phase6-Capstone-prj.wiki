@@ -3,7 +3,7 @@ Welcome to the Capstone-project-My movie Plan
 
 My Movie Plan is an frontend online movie ticket booking web application with a rich and user-friendly interface developed using Angular framework.
 
-[overview](https://github.com/Vedantika1509/phase6-Capstone-prj/wiki)
+"overview":https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/overview
 
 There are many website in the world that are interested in the in investing in the E-Commerce website because people are more interested in these kinds of websites now a days.
 
