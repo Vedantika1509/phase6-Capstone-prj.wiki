@@ -1,5 +1,5 @@
 # Home
-[**overview**](https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/overview)
+[**Overview**](https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/overview)
 
 **Contents:-**
 
