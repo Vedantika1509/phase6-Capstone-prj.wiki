@@ -1,4 +1,4 @@
-# Home
+**# Home
 [**Overview**](https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/overview)
 
 **Contents:-**
