@@ -1,3 +1,5 @@
+# Home
+
 [Background of the project](https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/Background)
  
 "Features Of the Application":https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/Features 
