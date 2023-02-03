@@ -33,7 +33,7 @@ No:-1800012345
 [Markdown - Markdown Editor](#Markdown-Editor)
 
 		[Markdown - Link](#Link)
-[vedantika](#vedantika)
+[Markdown-vedantika](#vedantika)
 
 
 
