@@ -25,16 +25,6 @@ For any help contact to helpline number.
 
 No:-1800012345
 
-[Link](#link)
-	- [Anchor links](#anchor-links)
-
-## Anchor links
-
-[Markdown - Summary](#Getting-started-with-Markdown)
-
-[Markdown - Markdown Editor](#Markdown-Editor)
-
-		[Markdown - Link](#Link)
 
 
 
