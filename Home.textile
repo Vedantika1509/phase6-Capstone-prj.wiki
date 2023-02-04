@@ -4,8 +4,9 @@ My Movie Plan is an frontend online movie ticket booking web application with a 
 
 "*Overview*":https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/overview
 
+There are many website in the world that are interested in the in investing in the E-Commerce website because people are more interested in these kinds of websites now a days.
 
-
+  People are becoming very busy with their schedule and have no time to go shopping or becoming very lazy so move out of their places. So Online shopping websites are becoming more and more popular among these kinds of people.
 
 *Contents:-*
 "Background of the project":https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/Background
