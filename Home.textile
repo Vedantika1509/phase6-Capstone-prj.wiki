@@ -5,6 +5,7 @@ My Movie Plan is an frontend online movie ticket booking web application with a 
 "*Overview*":https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/overview
 
 
+
 *Contents:-*
 "Background of the project":https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/Background
  
