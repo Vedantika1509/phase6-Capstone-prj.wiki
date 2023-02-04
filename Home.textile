@@ -8,7 +8,9 @@ There are many website in the world that are interested in the in investing in t
 
   People are becoming very busy with their schedule and have no time to go shopping or becoming very lazy so move out of their places. So Online shopping websites are becoming more and more popular among these kinds of people.
 
+
 *Contents:-*
+
 "Background of the project":https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/Background
  
 "Features Of the Application":https://github.com/Vedantika1509/phase6-Capstone-prj/wiki/Features 
